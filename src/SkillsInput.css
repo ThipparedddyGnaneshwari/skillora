@@ -1,0 +1,206 @@
+.skills-container {
+    padding: 30px 40px;
+    width: 100%;
+    background: #f8fafc;
+    box-sizing: border-box;
+    animation: fadeIn 0.4s ease-out;
+}
+
+.skills-container h1 {
+    font-size: 24px;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.skills-container p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.skills-box, .role-box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+    margin-bottom: 25px;
+    border: 1px solid #f1f5f9;
+}
+
+.skills-box h3, .role-box h3 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.skill-input {
+    display: flex;
+    gap: 12px;
+}
+
+.skill-input input {
+    flex: 1;
+    padding: 14px;
+    border: 2px solid #f1f5f9;
+    border-radius: 12px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.skill-input input:focus {
+    border-color: #bfdbfe;
+}
+
+.skill-input button {
+    padding: 0 25px;
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.skill-tags {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    border: 1px solid #dbeafe;
+}
+
+.tag button {
+    background: none;
+    border: none;
+    color: #94a3b8;
+    margin-left: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tag button:hover {
+    color: #ef4444;
+}
+
+/* --- NEW: Google Style Search Input --- */
+.google-search-input {
+    width: 260px; /* Adjusted to fit nicely next to the Add button */
+    height: 44px; /* Increased height for the pill shape */
+    border-radius: 24px; /* Perfect pill border radius */
+    border: 1px solid #dfe1e5;
+    padding-left: 44px; /* Leaves room for the SVG search icon */
+    padding-right: 20px;
+    font-size: 14px;
+    color: #3c4043;
+    outline: none;
+    transition: box-shadow 0.2s ease-in-out, border-color 0.2s ease-in-out;
+    background-color: #fff;
+}
+
+.google-search-input:focus {
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    border-color: transparent; /* Google removes the border on focus */
+}
+
+.google-search-input::placeholder {
+    color: #9aa0a6;
+}
+/* -------------------------------------- */
+
+
+/* Roles Grid */
+.roles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 15px;
+}
+
+.role {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-radius: 15px;
+    border: 2px solid #f1f5f9;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    user-select: none; /* NEW: Prevents text highlighting when double-clicking */
+}
+
+.role h4 {
+    margin: 0;
+    font-size: 15px;
+    color: #334155;
+}
+
+.role:hover {
+    transform: translateY(-2px);
+    border-color: #bfdbfe;
+}
+
+.active-role {
+    border-color: #2563eb;
+    background: #f0f7ff;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.1);
+}
+
+.radio-circle {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #cbd5e1;
+    border-radius: 50%;
+    transition: 0.3s;
+    flex-shrink: 0;
+}
+
+.radio-circle.filled {
+    border-color: #2563eb;
+    background: #2563eb;
+    position: relative;
+}
+
+.radio-circle.filled::after {
+    content: "";
+    width: 6px;
+    height: 6px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.analyze-btn {
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 50%, #1d4ed8 100%);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+    transition: 0.3s;
+}
+
+.analyze-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(37, 99, 235, 0.4);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

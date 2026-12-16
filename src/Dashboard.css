@@ -1,0 +1,75 @@
+/* --- Root Background (No white box here) --- */
+.dashboard-container-fluid {
+  padding: 50px;
+  background: #f8fafc; /* Clean, light-gray/blue tint */
+  min-height: 100vh;
+  perspective: 1500px;
+}
+
+/* --- Header --- */
+.page-header-minimal {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 50px;
+}
+.page-header-minimal h1 { font-size: 38px; color: #0f172a; font-weight: 800; letter-spacing: -1.5px; }
+.header-date { color: #94a3b8; font-weight: 700; font-size: 14px; text-transform: uppercase; }
+
+/* --- Stats Grid --- */
+.stats-grid-standalone {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-bottom: 70px;
+}
+
+/* --- Main Layout --- */
+.dashboard-layout-split {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+/* --- Expertise Section (No Box) --- */
+.expertise-clean-section {
+  background: transparent; /* No white rectangle */
+}
+.section-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.section-title-row h2 { font-size: 26px; font-weight: 800; color: #1e293b; display: flex; align-items: center; gap: 12px; }
+.view-all-link { background: none; border: none; color: #3b82f6; font-weight: 700; cursor: pointer; }
+
+/* --- Side Panel Elements --- */
+.path-card-standalone {
+  background: #0f172a; /* Only the role gets a dark box for contrast */
+  padding: 30px;
+  border-radius: 24px;
+  color: white;
+  position: relative;
+  margin-bottom: 40px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+.path-card-standalone h3 { font-size: 22px; margin-top: 5px; }
+.tiny-label { color: #94a3b8; font-size: 11px; text-transform: uppercase; font-weight: 700; }
+.path-icon-float { position: absolute; right: 25px; top: 25px; font-size: 30px; opacity: 0.5; }
+.path-edit-btn { margin-top: 20px; background: rgba(255,255,255,0.1); border: none; color: white; padding: 8px 15px; border-radius: 10px; cursor: pointer; }
+
+.activity-log-standalone h4 {
+  font-size: 18px;
+  color: #1e293b;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+/* --- Global Animations --- */
+.wave { display: inline-block; animation: wave-anim 2.5s infinite; }
+@keyframes wave-anim { 0%, 100% { transform: rotate(0deg); } 20% { transform: rotate(15deg); } 40% { transform: rotate(-10deg); } }
+
+.pulse-dot-small { width: 10px; height: 100%; background: #22c55e; border-radius: 50%; height: 10px; width: 10px; animation: p-green 2s infinite; }
+@keyframes p-green { 0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); } 70% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); } }

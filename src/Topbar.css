@@ -1,0 +1,71 @@
+.topbar {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px; /* Aligns title with your roadmap cards */
+  background-color: #f8fafc;
+  box-sizing: border-box;
+  flex-shrink: 0; /* Ensures it stays visible at the top */
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.topbar-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.action-icon {
+  position: relative;
+  font-size: 18px;    /* Slightly smaller icons */
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 7px;
+  height: 7px;
+  background: #ef4444;
+  border-radius: 50%;
+  border: 2px solid #f8fafc;
+}
+
+.profile-box {
+  width: 40px;        /* More compact profile box */
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #4f8cff, #8b5cf6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.profile-avatar {
+  font-size: 24px;
+  color: white;
+}
+.profile-link {
+  text-decoration: none;
+  display: block;
+}
+
+.profile-box:hover {
+  transform: translateY(-2px);
+  transition: transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(79, 140, 255, 0.3);
+}

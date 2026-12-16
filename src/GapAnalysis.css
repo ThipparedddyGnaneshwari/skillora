@@ -1,0 +1,162 @@
+/* Container Layout */
+.gap-analysis-container {
+    padding: 30px 40px;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+/* 1. POP HIGHLIGHT EFFECT (For General Cards) */
+.pop-effect {
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid transparent;
+}
+
+.pop-effect:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(99, 102, 241, 0.1);
+    border-color: #cbd5e1;
+    background-color: #ffffff;
+}
+
+.pop-effect:active {
+    transform: scale(0.98);
+}
+
+/* Stats & Header Styles */
+.header-text h1 { font-size: 24px; font-weight: 700; margin-bottom: 4px; }
+.header-text p { color: #64748b; font-size: 14px; }
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 25px 0 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* 2. Missing Skills Section */
+.missing-skills-section { margin-bottom: 35px; }
+.section-title { font-size: 18px; font-weight: 600; margin-bottom: 15px; color: #1e293b; }
+
+.skill-item-card {
+    background: white;
+    padding: 20px 24px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #e2e8f0;
+}
+
+.skill-header { display: flex; justify-content: space-between; align-items: center; }
+.badge-pill { padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 500; margin-left: 10px; }
+
+.priority-high-priority { background: #fee2e2; color: #991b1b; }
+.priority-medium-priority { background: #fef9c3; color: #854d0e; }
+.priority-low-priority { background: #dcfce7; color: #166534; }
+.category-tag { background: #f3e8ff; color: #6b21a8; }
+
+.progress-track { height: 8px; background: #f1f5f9; border-radius: 10px; margin: 15px 0 8px; overflow: hidden; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, #3b82f6, #a855f7); border-radius: 10px; }
+
+.learn-now-btn {
+    border: 1.5px solid #2563eb;
+    background: transparent;
+    color: #2563eb;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.learn-now-btn:hover { background: #2563eb; color: white; }
+
+/* 3. ROADMAP GRID */
+.roadmap-summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 40px;
+    align-items: stretch;
+}
+
+.summary-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* INTERACTIVE POP DOTS Logic */
+.learning-list { list-style: none; padding: 0; }
+.learning-list-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f8fafc;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.order-number {
+    background: #6366f1;
+    color: white;
+    min-width: 32px; /* Slightly larger base size */
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: bold;
+    /* Bouncy transition for the "Pop" */
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+    box-shadow: 0 2px 4px rgba(99, 102, 241, 0.2);
+}
+
+/* Hover effect: The dot grows and glows */
+.learning-list-item:hover .order-number {
+    transform: scale(1.3) rotate(5deg);
+    background: #4f46e5;
+    box-shadow: 0 0 15px rgba(79, 70, 229, 0.6);
+}
+
+.list-skill-name { font-weight: 600; font-size: 14px; margin: 0; transition: color 0.3s ease; }
+.learning-list-item:hover .list-skill-name { color: #4f46e5; }
+
+/* 4. TIMELINE BOXES */
+.timeline-container { display: flex; flex-direction: column; gap: 12px; }
+.timeline-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: #f8fafc;
+    border-left: 4px solid #3b82f6;
+    border-radius: 4px 8px 8px 4px;
+    transition: background-color 0.3s ease;
+}
+
+.timeline-row:hover { background-color: #eff6ff; }
+.phase-label { font-weight: 700; font-size: 14px; display: block; }
+.phase-title { font-size: 13px; color: #64748b; }
+.timeline-duration-badge { background: #dbeafe; color: #2563eb; padding: 4px 10px; border-radius: 12px; font-size: 11px; font-weight: 600; }
+
+/* 5. QUICK STATS FOOTER */
+.quick-stats-section { margin-top: 20px; }
+.quick-stats-footer { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 15px; }
+.footer-card { background: #f8fafc; padding: 24px; border-radius: 12px; text-align: center; }
+.footer-val { font-size: 20px; font-weight: bold; margin-bottom: 5px; }
+.blue { color: #2563eb; }
+.purple { color: #8b5cf6; }
+.green { color: #10b981; }
+.footer-label { font-size: 12px; color: #64748b; }

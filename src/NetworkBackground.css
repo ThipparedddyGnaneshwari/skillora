@@ -1,0 +1,23 @@
+.network-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -2; 
+  /* Pure white background to match reference */
+  background-color: #ffffff; 
+  pointer-events: none; 
+}
+
+.network-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  /* CHANGED: Dropped from 0.8 to 0.3 so the purple pops through! */
+  background-color: rgba(248, 250, 252, 0.3); 
+  z-index: -1;
+  pointer-events: none;
+}
